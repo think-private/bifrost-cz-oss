@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/cli-agents/overview.mdx, docs/cli-agents/claude-code.mdx, docs/cli-agents/codex-cli.mdx
-upstream-commit: 3efed2f7995f4f8c12005cda0d773cc6f8a3b60b
-sestaveno: 2026-11-19
+upstream-commit: 31c359d59527b2ea6ab20a32972251ba2ef482db
+sestaveno: 2026-12-03
 -->
 
 # CLI agenti: Claude Code a Codex CLI
@@ -134,4 +134,4 @@ Stejným způsobem lze přes Bifrost pustit také Gemini CLI, Qwen Code, OpenCod
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/cli-agents/overview.mdx`, `docs/cli-agents/claude-code.mdx` a `docs/cli-agents/codex-cli.mdx`, commit `3efed2f`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originály: https://docs.getbifrost.ai/cli-agents/overview, https://docs.getbifrost.ai/cli-agents/claude-code a https://docs.getbifrost.ai/cli-agents/codex-cli</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/cli-agents/overview.mdx`, `docs/cli-agents/claude-code.mdx` a `docs/cli-agents/codex-cli.mdx`, commit `31c359d`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originály: https://docs.getbifrost.ai/cli-agents/overview, https://docs.getbifrost.ai/cli-agents/claude-code a https://docs.getbifrost.ai/cli-agents/codex-cli</sub>

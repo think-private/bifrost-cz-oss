@@ -2,8 +2,8 @@
 druh: přehled (sestaveno z ceníku a dokumentace výrobce, ne překlad stránky)
 zdroje: maximhq/bifrost docs/overview.mdx, docs/enterprise/overview.mdx, docs/deployment-guides/overview.mdx, docs/features/governance/budget-and-limits.mdx, docs/mcp/virtual-mcps.mdx, docs/mcp/auth/overview.mdx, docs/features/observability/prometheus.mdx
 web: https://www.getmaxim.ai/bifrost/pricing (stav 2026-11-14, nehlídá se automaticky)
-upstream-commit: 093b91f34c2fb5adbe4eb377f025fe87f2985458
-sestaveno: 2026-12-01
+upstream-commit: 31c359d59527b2ea6ab20a32972251ba2ef482db
+sestaveno: 2026-12-03
 -->
 
 # Bifrost OSS a Enterprise: co je v které edici
@@ -111,4 +111,4 @@ Legenda: ✅ obsaženo, ❌ není, ➕ rozšířeno oproti OSS.
 
 ---
 
-<sub>Přehled sestavil think private z ceníku výrobce (https://www.getmaxim.ai/bifrost/pricing, stav 14. 11. 2026) a z oficiální dokumentace Bifrostu (Apache 2.0, commit `093b91f`), mimo jiné `docs/overview.mdx` a `docs/enterprise/overview.mdx`. Nejde o oficiální dokument Maxim AI.</sub>
+<sub>Přehled sestavil think private z ceníku výrobce (https://www.getmaxim.ai/bifrost/pricing, stav 14. 11. 2026) a z oficiální dokumentace Bifrostu (Apache 2.0, commit `31c359d`), mimo jiné `docs/overview.mdx` a `docs/enterprise/overview.mdx`. Nejde o oficiální dokument Maxim AI.</sub>
