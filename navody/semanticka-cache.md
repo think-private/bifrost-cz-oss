@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/features/semantic-caching.mdx
-upstream-commit: 0fb93426bea0e211963773c0a46876452869276c
-sestaveno: 2026-11-14
+upstream-commit: e9361848af406cbbbab16d9bb5313853aaa570d4
+sestaveno: 2026-12-02
 -->
 
 # Sémantická cache
@@ -166,4 +166,4 @@ curl -X DELETE http://localhost:8080/api/cache/clear-by-key/tenant%20a%3Asession
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/features/semantic-caching.mdx`, commit `0fb9342`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originál: https://docs.getbifrost.ai/features/semantic-caching</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/features/semantic-caching.mdx`, commit `e936184`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originál: https://docs.getbifrost.ai/features/semantic-caching</sub>

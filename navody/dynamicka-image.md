@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/plugins/building-dynamic-binary.mdx, docs/deployment-guides/helm/plugins.mdx, docs/deployment-guides/helm/values.mdx, docs/deployment-guides/helm.mdx
-upstream-commit: 3efed2f7995f4f8c12005cda0d773cc6f8a3b60b
-sestaveno: 2026-11-19
+upstream-commit: e9361848af406cbbbab16d9bb5313853aaa570d4
+sestaveno: 2026-12-02
 -->
 
 # Dynamická image pro vlastní pluginy
@@ -179,4 +179,4 @@ Plugin lze také stáhnout init kontejnerem, postup je v [dokumentaci výrobce](
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/plugins/building-dynamic-binary.mdx`, `docs/deployment-guides/helm/plugins.mdx`, `docs/deployment-guides/helm/values.mdx` a `docs/deployment-guides/helm.mdx`, commit `3efed2f`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód výrobce je převzatý beze změny. Originály: https://docs.getbifrost.ai/plugins/building-dynamic-binary a https://docs.getbifrost.ai/deployment-guides/helm/plugins</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/plugins/building-dynamic-binary.mdx`, `docs/deployment-guides/helm/plugins.mdx`, `docs/deployment-guides/helm/values.mdx` a `docs/deployment-guides/helm.mdx`, commit `e936184`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód výrobce je převzatý beze změny. Originály: https://docs.getbifrost.ai/plugins/building-dynamic-binary a https://docs.getbifrost.ai/deployment-guides/helm/plugins</sub>
