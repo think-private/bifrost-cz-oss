@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/features/observability/default.mdx, docs/features/telemetry.mdx, docs/features/observability/prometheus.mdx, docs/features/observability/otel.mdx
-upstream-commit: 31c359d59527b2ea6ab20a32972251ba2ef482db
-sestaveno: 2026-12-03
+upstream-commit: 850126726c0b14d4262b83017fd31ad5272a231e
+sestaveno: 2026-12-10
 -->
 
 # Observabilita
@@ -166,4 +166,4 @@ Hotové nastavení pro Grafana Cloud, Datadog, New Relic, Honeycomb, Langfuse a 
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/features/observability/default.mdx`, `docs/features/telemetry.mdx`, `docs/features/observability/prometheus.mdx` a `docs/features/observability/otel.mdx`, commit `31c359d`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originály: https://docs.getbifrost.ai/features/observability/default, https://docs.getbifrost.ai/features/telemetry, https://docs.getbifrost.ai/features/observability/prometheus a https://docs.getbifrost.ai/features/observability/otel</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/features/observability/default.mdx`, `docs/features/telemetry.mdx`, `docs/features/observability/prometheus.mdx` a `docs/features/observability/otel.mdx`, commit `8501267`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originály: https://docs.getbifrost.ai/features/observability/default, https://docs.getbifrost.ai/features/telemetry, https://docs.getbifrost.ai/features/observability/prometheus a https://docs.getbifrost.ai/features/observability/otel</sub>

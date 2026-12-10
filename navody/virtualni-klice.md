@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/features/governance/virtual-keys.mdx
-upstream-commit: 0fb93426bea0e211963773c0a46876452869276c
-sestaveno: 2026-11-14
+upstream-commit: 850126726c0b14d4262b83017fd31ad5272a231e
+sestaveno: 2026-12-10
 -->
 
 # Virtuální klíče
@@ -161,4 +161,4 @@ Klíči lze nastavit čas vypršení (`expires_at`, ve formátu RFC3339). Po ně
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/features/governance/virtual-keys.mdx`, commit `0fb9342`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originál: https://docs.getbifrost.ai/features/governance/virtual-keys</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/features/governance/virtual-keys.mdx`, commit `8501267`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originál: https://docs.getbifrost.ai/features/governance/virtual-keys</sub>

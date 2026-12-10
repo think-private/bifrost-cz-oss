@@ -1,7 +1,7 @@
 <!--
 zdroj: maximhq/bifrost docs/quickstart/gateway/decisions.mdx
-upstream-commit: 3efed2f7995f4f8c12005cda0d773cc6f8a3b60b
-prelozeno: 2026-11-19
+upstream-commit: 850126726c0b14d4262b83017fd31ad5272a231e
+prelozeno: 2026-12-10
 -->
 
 # Decisions
@@ -33,6 +33,7 @@ Pokud chcete poskytovatele zvolit výslovně, zapisujte modely jako `provider/mo
 | [Perplexity](https://docs.getbifrost.ai/providers/supported-providers/perplexity#3-decisions) | `perplexity/pplx-decider-v1.1-27b`, `perplexity/pplx-decider-v1-27b` | `/v1/decisions` | Ano |
 | [Baseten](https://docs.getbifrost.ai/providers/supported-providers/baseten#6-decisions) | `baseten/decision-models/baseten-joey-2b-latest`, `baseten/decision-models/baseten-elephant-9b-latest`, `baseten/decision-models/baseten-mammoth-27b-latest` | `/v1/decisions` | Ano, vložené přímo |
 | [Gemini](https://docs.getbifrost.ai/providers/supported-providers/gemini#12-decisions) | `gemini/gemini-decision-1` | `/v1/decisions` | Ano, navíc zvuk, video a [soubory](#soubory) PDF |
+| [Fireworks](https://docs.getbifrost.ai/providers/supported-providers/fireworks#5-decisions-rune) | `fireworks/accounts/fireworks/models/rune` | `/v1/decisions` | Ne |
 | [Ollama](https://docs.getbifrost.ai/providers/supported-providers/ollama#6-decisions) | `ollama/nimble`, `ollama/clef-flash`, `ollama/tev1:0.8b` | `/v1/decisions` | Ano, jen base64 |
 | [Azure](https://docs.getbifrost.ai/providers/supported-providers/azure#10-decisions) | `azure/Microsoft-Decision-1` (alias klíče ho namapuje na vaše nasazení) | `/v1/decisions` | Ne |
 | [Databricks](https://docs.getbifrost.ai/providers/supported-providers/databricks#decisions) | `databricks/ai_decide`, `databricks/system.ai.openjev-qwen35-4b`, `databricks/system.ai.typesafeai-jev-1-14-0` | `/v1/decisions` | Modely System One, odkazem (viz [Obrázky odkazem](#obrázky-odkazem)) |
@@ -342,4 +343,4 @@ Bifrost tělo považuje za mapový tvar, když je `questions` objekt s klíči p
 
 ---
 
-<sub>Přeloženo z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/quickstart/gateway/decisions.mdx`, commit `3efed2f`. Změny: překlad do češtiny, převod z MDX do Markdownu. Originál: https://docs.getbifrost.ai/quickstart/gateway/decisions</sub>
+<sub>Přeloženo z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/quickstart/gateway/decisions.mdx`, commit `8501267`. Změny: překlad do češtiny, převod z MDX do Markdownu. Originál: https://docs.getbifrost.ai/quickstart/gateway/decisions</sub>
