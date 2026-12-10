@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/plugins/getting-started.mdx, docs/plugins/sequencing.mdx, docs/deployment-guides/config-json/plugins.mdx, docs/plugins/writing-wasm-plugin.mdx
-upstream-commit: 0fb93426bea0e211963773c0a46876452869276c
-sestaveno: 2026-11-14
+upstream-commit: 850126726c0b14d4262b83017fd31ad5272a231e
+sestaveno: 2026-12-10
 -->
 
 # Pluginy v kostce
@@ -93,4 +93,4 @@ Než začnete psát plugin, ověřte, jestli potřebu nepokryje vestavěná funk
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/plugins/getting-started.mdx`, `docs/plugins/sequencing.mdx`, `docs/deployment-guides/config-json/plugins.mdx` a `docs/plugins/writing-wasm-plugin.mdx`, commit `0fb9342`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Originály: https://docs.getbifrost.ai/plugins/getting-started, https://docs.getbifrost.ai/plugins/sequencing a https://docs.getbifrost.ai/deployment-guides/config-json/plugins</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/plugins/getting-started.mdx`, `docs/plugins/sequencing.mdx`, `docs/deployment-guides/config-json/plugins.mdx` a `docs/plugins/writing-wasm-plugin.mdx`, commit `8501267`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Originály: https://docs.getbifrost.ai/plugins/getting-started, https://docs.getbifrost.ai/plugins/sequencing a https://docs.getbifrost.ai/deployment-guides/config-json/plugins</sub>

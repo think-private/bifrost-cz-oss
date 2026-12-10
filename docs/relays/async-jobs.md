@@ -1,7 +1,7 @@
 <!--
 zdroj: maximhq/bifrost docs/relays/async-jobs.mdx
-upstream-commit: 093b91f34c2fb5adbe4eb377f025fe87f2985458
-prelozeno: 2026-12-01
+upstream-commit: 850126726c0b14d4262b83017fd31ad5272a231e
+prelozeno: 2026-12-10
 -->
 
 # Async Jobs
@@ -188,8 +188,8 @@ Pokud odpověď na spouštěcí volání neobsahuje ID úlohy, které Bifrost m�
 
 ## ID úloh, které Bifrost nesleduje
 
-ID úlohy pochází z odpovědi API a vkládá se do cesty dotazu na stav. Aby se s přihlašovacími údaji relay nedostalo na jinou cestu v API, Bifrost sleduje jen ID z tisknutelných znaků bez mezer, `\`, `?`, `#`, segmentů cesty `.` nebo `..` (ani s `;params` za nimi, jako `..;x`) o délce nejvýše 160 bajtů. Odpověď s jakýmkoli jiným ID se účtuje jako běžné volání a úloha se nesleduje.
+ID úlohy pochází z odpovědi API a vkládá se do cesty dotazu na stav. Aby se s přihlašovacími údaji relay nedostalo na jinou cestu v API, Bifrost sleduje jen ID z tisknutelných znaků bez mezer, `\`, `?`, `#`, segmentů cesty `.` nebo `..` (ani s `;params` za nimi, jako `..;x`). Délka ID není omezená. Odpověď s jakýmkoli jiným ID se účtuje jako běžné volání a úloha se nesleduje.
 
 ---
 
-<sub>Přeloženo z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/relays/async-jobs.mdx`, commit `093b91f`. Změny: překlad do češtiny, převod z MDX do Markdownu. Originál: https://docs.getbifrost.ai/relays/async-jobs</sub>
+<sub>Přeloženo z oficiální dokumentace Bifrostu (Apache 2.0), soubor `docs/relays/async-jobs.mdx`, commit `8501267`. Změny: překlad do češtiny, převod z MDX do Markdownu. Originál: https://docs.getbifrost.ai/relays/async-jobs</sub>
