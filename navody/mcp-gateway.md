@@ -1,8 +1,8 @@
 <!--
 druh: rychlý návod (výběr a zkrácení, ne úplný překlad)
 zdroje: maximhq/bifrost docs/mcp/overview.mdx, docs/mcp/connecting-to-servers.mdx, docs/cli-agents/overview.mdx
-upstream-commit: 3efed2f7995f4f8c12005cda0d773cc6f8a3b60b
-sestaveno: 2026-11-19
+upstream-commit: c3a3d86ba7f4aac69d14df956f67028b2a475dc4
+sestaveno: 2026-12-14
 -->
 
 # MCP gateway
@@ -166,4 +166,4 @@ Bez virtuálního klíče a s vypnutým vynucením ověřování vidí klient v�
 
 ---
 
-<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/mcp/overview.mdx`, `docs/mcp/connecting-to-servers.mdx` a `docs/cli-agents/overview.mdx`, commit `3efed2f`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originály: https://docs.getbifrost.ai/mcp/overview a https://docs.getbifrost.ai/mcp/connecting-to-servers</sub>
+<sub>Zkrácený návod, který sestavil think private z oficiální dokumentace Bifrostu (Apache 2.0), soubory `docs/mcp/overview.mdx`, `docs/mcp/connecting-to-servers.mdx` a `docs/cli-agents/overview.mdx`, commit `c3a3d86`. Změny: výběr a zkrácení obsahu, překlad do češtiny, převod z MDX do Markdownu. Kód je převzatý beze změny. Originály: https://docs.getbifrost.ai/mcp/overview a https://docs.getbifrost.ai/mcp/connecting-to-servers</sub>
